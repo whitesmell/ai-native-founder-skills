@@ -1,0 +1,4 @@
+interface:
+  display_name: "Problem Hypothesis Refiner"
+  short_description: "Turn ideas into falsifiable problems"
+  default_prompt: "Use $problem-hypothesis-refiner to turn my startup idea into a testable problem hypothesis."

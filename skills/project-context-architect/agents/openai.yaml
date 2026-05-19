@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Context Architect"
+  short_description: "Create durable AI coding context"
+  default_prompt: "Use $project-context-architect to create project context before AI coding begins."

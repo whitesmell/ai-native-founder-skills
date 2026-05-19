@@ -1,0 +1,4 @@
+interface:
+  display_name: "Measurement Framework Builder"
+  short_description: "Define PMF metrics before launch"
+  default_prompt: "Use $measurement-framework-builder to define launch metrics and false positives."

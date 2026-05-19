@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-Native Founder Navigator"
+  short_description: "Start here and choose the next skill"
+  default_prompt: "Use $ai-native-founder-navigator to diagnose my startup stage and choose the next founder skill."

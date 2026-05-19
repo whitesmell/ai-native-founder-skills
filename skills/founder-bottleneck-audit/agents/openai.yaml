@@ -1,0 +1,4 @@
+interface:
+  display_name: "Founder Bottleneck Audit"
+  short_description: "Map and reduce founder bottlenecks"
+  default_prompt: "Use $founder-bottleneck-audit to find which workflows depend too much on me."

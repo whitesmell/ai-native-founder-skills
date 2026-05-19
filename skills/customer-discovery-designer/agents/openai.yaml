@@ -1,0 +1,4 @@
+interface:
+  display_name: "Customer Discovery Designer"
+  short_description: "Design behavior-based interviews"
+  default_prompt: "Use $customer-discovery-designer to design interviews that test my problem hypothesis."

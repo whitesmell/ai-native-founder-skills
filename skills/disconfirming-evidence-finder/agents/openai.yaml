@@ -1,0 +1,4 @@
+interface:
+  display_name: "Disconfirming Evidence Finder"
+  short_description: "Red-team startup assumptions"
+  default_prompt: "Use $disconfirming-evidence-finder to red-team my startup idea before I build."

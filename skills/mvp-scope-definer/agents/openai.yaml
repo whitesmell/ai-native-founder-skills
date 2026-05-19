@@ -1,0 +1,4 @@
+interface:
+  display_name: "MVP Scope Definer"
+  short_description: "Define evidence-driven MVP scope"
+  default_prompt: "Use $mvp-scope-definer to define a focused MVP scope and non-goals."

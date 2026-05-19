@@ -1,0 +1,4 @@
+interface:
+  display_name: "Competitor Red Team"
+  short_description: "Pressure-test competitive threats"
+  default_prompt: "Use $competitor-red-team to map competitors and argue why they might beat us."
